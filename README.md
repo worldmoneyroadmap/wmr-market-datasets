@@ -9,7 +9,7 @@ Both carry the same six files. The original files are regenerated at every site 
 [data library page](https://worldmoneyroadmap.com/en/data/#datasets).
 
 <!-- BEGIN:stamp -->
-**Last refreshed: 2026-12-12 (UTC).** Row counts below match the files in `data/`.
+**Last refreshed: 2026-12-19 (UTC).** Row counts below match the files in `data/`.
 <!-- END:stamp -->
 
 ## Files
@@ -24,8 +24,8 @@ All files are in [`data/`](data/). Column descriptions and units for every file 
 | [`market-dates.csv`](data/market-dates.csv) | U.S. and Korean market holidays and early closes, FOMC decision days, U.S. CPI and jobs-report release dates, U.S. monthly options and KOSPI 200 futures and options expirations, and SPDR ETF (SPY, DIA, MDY) ex-dividend dates in one table. Status = official, expected, tentative or calculated (rule-based). | 150 | 2026-12-01 | 30.0 KB | NYSE holiday and early-close notice (ICE investor relations), Federal Reserve FOMC calendar, U.S. Bureau of Labor Statistics release schedules, Cboe options calendar, State Street SPDR distribution schedule, Korea Astronomy and Space Science Institute calendar of official public holidays (Korean holidays not yet announced by the Korea Exchange are expected), and a Korean broker guide to the KOSPI 200 expiration rule (second Thursday) (source URL on every row) |
 | [`trading-days.csv`](data/trading-days.csv) | Trading days per month after removing weekends and market holidays (WMR calculation). U.S. early-close days count as trading days. Korean figures are expected until the Korea Exchange announces its holidays. | 39 | 2026-12-01 | 1.3 KB | WMR calculation from the NYSE holiday calendar (Dec 23, 2025) and Korea Exchange holidays / official public holidays |
 | [`us-financials-sec.csv`](data/us-financials-sec.csv) | 10-Q and 10-K XBRL values filed with the SEC by the U.S. companies covered by WMR stock pages (fiscal-year basis). Fourth-quarter values are the annual total minus the first three quarters (q4_derived = 1; EPS not derived). Page tables round these values to billions or millions. | 6,034 | 2026-11-25 | 683.5 KB | [U.S. Securities and Exchange Commission (SEC) EDGAR XBRL companyfacts](https://www.sec.gov/edgar/sec-api-documentation) |
-| [`ai-lab-nav.csv`](data/ai-lab-nav.csv) | Daily value and cumulative return since start of the paper accounts run only by AI. Hypothetical, not real trades, and not investment advice. Daily benchmark index values (third-party prices) are not included. | 167 | 2026-12-11 | 8.4 KB | WMR calculation (AI experiment execution engine) |
-| [`ai-lab-metrics.csv`](data/ai-lab-metrics.csv) | For each paper account: cumulative return, the benchmark's cumulative return over the same period and the gap, maximum drawdown, volatility, Sharpe, Sortino and information ratios, beta, trade count and costs, as calculated by WMR. With a short history the verdict is too_early. Not investment advice. | 6 | 2026-12-11 | 1.2 KB | WMR calculation (AI experiment performance metrics) |
+| [`ai-lab-nav.csv`](data/ai-lab-nav.csv) | Daily value and cumulative return since start of the paper accounts run only by AI. Hypothetical, not real trades, and not investment advice. Daily benchmark index values (third-party prices) are not included. | 202 | 2026-12-18 | 10.1 KB | WMR calculation (AI experiment execution engine) |
+| [`ai-lab-metrics.csv`](data/ai-lab-metrics.csv) | For each paper account: cumulative return, the benchmark's cumulative return over the same period and the gap, maximum drawdown, volatility, Sharpe, Sortino and information ratios, beta, trade count and costs, as calculated by WMR. With a short history the verdict is too_early. Not investment advice. | 6 | 2026-12-18 | 1.2 KB | WMR calculation (AI experiment performance metrics) |
 <!-- END:files -->
 
 ## Sources and attribution

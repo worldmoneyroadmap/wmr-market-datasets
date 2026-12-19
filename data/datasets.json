@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:08:48Z",
+  "generated_at": "2026-12-19T02:33:06Z",
   "language": "en",
   "license": "Reuse allowed with attribution (CC BY 4.0); see license_url",
   "license_url": "https://worldmoneyroadmap.com/en/content-use/#datasets",
@@ -225,8 +225,8 @@
       "url": "https://worldmoneyroadmap.com/data/csv/en/us-financials-sec.csv"
     },
     {
-      "as_of": "2026-12-11",
-      "citation": "World Money Roadmap, \"AI investing experiment — daily paper-account value and cumulative return\", https://worldmoneyroadmap.com/data/csv/en/ai-lab-nav.csv, as of 2026-12-11. Underlying data: WMR calculation (AI experiment execution engine).",
+      "as_of": "2026-12-18",
+      "citation": "World Money Roadmap, \"AI investing experiment — daily paper-account value and cumulative return\", https://worldmoneyroadmap.com/data/csv/en/ai-lab-nav.csv, as of 2026-12-18. Underlying data: WMR calculation (AI experiment execution engine).",
       "columns": [
         {
           "description": "Date (YYYY-MM-DD)",
@@ -256,18 +256,18 @@
       "pages": [
         "https://worldmoneyroadmap.com/en/ai-lab/"
       ],
-      "rows": 167,
-      "sha256": "b1b761196dbb841b7f54a0782fc8ce373b9685e28e01c952f91f86eee2484e4a",
+      "rows": 202,
+      "sha256": "5a04a96edb305ed849a104de907abb90f49f4eed7ebabaf75a5063d258b61d60",
       "source": "WMR calculation (AI experiment execution engine)",
       "source_url": "",
-      "temporal_coverage": "2026-11-09/2026-12-11",
+      "temporal_coverage": "2026-11-09/2026-12-18",
       "title": "AI investing experiment — daily paper-account value and cumulative return",
       "update_frequency": "After each market close",
       "url": "https://worldmoneyroadmap.com/data/csv/en/ai-lab-nav.csv"
     },
     {
-      "as_of": "2026-12-11",
-      "citation": "World Money Roadmap, \"AI investing experiment — account metrics (vs. benchmark, risk, costs)\", https://worldmoneyroadmap.com/data/csv/en/ai-lab-metrics.csv, as of 2026-12-11. Underlying data: WMR calculation (AI experiment performance metrics).",
+      "as_of": "2026-12-18",
+      "citation": "World Money Roadmap, \"AI investing experiment — account metrics (vs. benchmark, risk, costs)\", https://worldmoneyroadmap.com/data/csv/en/ai-lab-metrics.csv, as of 2026-12-18. Underlying data: WMR calculation (AI experiment performance metrics).",
       "columns": [
         {
           "description": "Account code",
@@ -358,7 +358,7 @@
         "https://worldmoneyroadmap.com/en/ai-lab/"
       ],
       "rows": 6,
-      "sha256": "87cf4787bce033b506a4953a2362e65e6f94d028ed1e3f1c60d14dffedd92758",
+      "sha256": "9045d6af65f692f59000dc09ec3ca6420042db4b6a4983bf43953014887892f7",
       "source": "WMR calculation (AI experiment performance metrics)",
       "source_url": "",
       "temporal_coverage": "2026-11-09",
